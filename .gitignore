@@ -1,0 +1,19 @@
+# Python Environment
+.venv/
+venv/
+env/
+ENV/
+
+# Python Compiled Files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE Settings
+.vscode/
+.idea/
+*.swp
+
+# OS Specific Files
+.DS_Store
+Thumbs.db
